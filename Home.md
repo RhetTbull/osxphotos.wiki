@@ -1,4 +1,4 @@
-Welcome to the osxphotos wiki!
+Welcome to the osxphotos wiki!  The purpose of this wiki is to provide additional details on the implementation of osxphotos for developers who want to understand how the code works.  It also documents details about the structure of the Photos database files for those that would like to extend osxphotos or create other projects that use the Photos database.
 
 # Table of Contents
 * [Motivation for this project](https://github.com/RhetTbull/osxphotos/wiki/Motivation-for-this-project)
