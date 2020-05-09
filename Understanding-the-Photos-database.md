@@ -9,5 +9,5 @@ osxphotos currently supports the following versions of the Photos database and a
 In Photos 2.0 - 4.0, the database format is very similar between versions.  Photos 5.0 appeared to be a complete rewrite with a completely different database structure.
 
 In Photos 2.0 - 4.0, the sqlite3 database is located in:
-    `~/Pictures/Photos Library.photoslibrary/database/photos.db'
+    `~/Pictures/Photos Library.photoslibrary/database/photos.db`
 
