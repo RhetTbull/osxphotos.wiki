@@ -1,3 +1,4 @@
+The schema for Photos version 4 databases, as produced by `sqlite3 photos.db ".schema"` is:
 
 ```sql
 CREATE TABLE LiGlobals (modelId integer primary key, keyPath varchar, value varchar, blobValue blob);
