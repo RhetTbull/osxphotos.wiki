@@ -34,3 +34,5 @@ The version is a 4-digit integer, the first digit of which signifies which versi
 Photos 5 database schema can be found [here](https://github.com/RhetTbull/osxphotos/wiki/Photos-Version-5-Database).
 
 Photos 4 database schema can be found [here](https://github.com/RhetTbull/osxphotos/wiki/Photos-4-database-schema).
+
+[home](https://github.com/RhetTbull/osxphotos/wiki)
