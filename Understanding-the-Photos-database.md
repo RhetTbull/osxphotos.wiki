@@ -31,4 +31,4 @@ The version is a 4-digit integer, the first digit of which signifies which versi
 * Photos 4.0 (10.14.6) == 4025
 * Photos 5.0 (10.15.0) == 6000
 
-
+Detailed explanation of Photos 5 database structure can be found [here](https://github.com/RhetTbull/osxphotos/wiki/Photos-Version-5-Database).
