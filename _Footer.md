@@ -1,0 +1,1 @@
+[home](https://github.com/RhetTbull/osxphotos/wiki)
