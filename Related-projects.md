@@ -1,6 +1,6 @@
 The following projects are useful for understanding additional details about how Photos stores information about photos.  Several of these are either no longer maintained or only work for older versions of Photos libraries but are none the less useful for reference.
 
-## Related projects
+
 * [patrikhson/photo-export](https://github.com/patrikhson/photo-export): Exports older versions of Photos databases.  Provided the inspiration for osxphotos.
 * [orangeturtle739/photos-export](https://github.com/orangeturtle739/photos-export): Set of scripts to export Photos libraries.
 * [ndbroadbent/icloud_photos_downloader](https://github.com/ndbroadbent/icloud_photos_downloader): Download photos from iCloud.  Currently unmaintained.
