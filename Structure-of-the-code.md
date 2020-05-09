@@ -49,3 +49,5 @@ As an example, here's a rough outline of what you'd need to do to add support fo
 6. Add at least one test to `tests/`!
 7. Ensure all tests pass `python3 -m pytest tests/`
 8. Submit a pull request :-)
+
+[home](https://github.com/RhetTbull/osxphotos/wiki)
