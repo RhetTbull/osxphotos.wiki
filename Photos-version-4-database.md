@@ -1,0 +1,1 @@
+The full schema for Photos 4 databases can be found [here](https://github.com/RhetTbull/osxphotos/wiki/Photos-4-database-schema).
