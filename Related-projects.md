@@ -8,3 +8,4 @@ The following projects are useful for understanding additional details about how
 * [MossieurPropre/PhotosAlbumExporter](https://github.com/MossieurPropre/PhotosAlbumExporter): Javascript script to export photos while maintaining album structure.
 * [ajslater/magritte](https://github.com/ajslater/magritte): Another python command line script for exporting photos from older versions of Photos libraries.
 * [neilpa/phace](https://github.com/neilpa/phace): Go project with the goal of exporting face tag data from the Photos library.
+* [iphoto2xmp](https://github.com/jensb/iphoto2xmp): Ruby project to export an Apple iPhoto image library to a new directory (using hardlinks) with all metadata saved in XMP sidecar files.
