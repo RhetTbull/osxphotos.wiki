@@ -9,7 +9,7 @@ The highlighted rows in screenshot below show 4 photos in an album with default 
 
 <img width="718" alt="Screen Shot 2020-07-06 at 12 33 19 AM" src="https://user-images.githubusercontent.com/41546558/86567993-0d870580-bf21-11ea-9372-110826bdd888.png">
 
-In screenshot below, I manually re-sorted the images, moving the last image (uuid = 6bxcNnzRQKGnK4uPrCJ9UQ) to the beginning of the album.  Note it's `orderNumber` changed from 4096 to 1536, placing it first in the album.  
+In screenshot below, I manually re-sorted the images, moving the second to last image (uuid = 6bxcNnzRQKGnK4uPrCJ9UQ) to the beginning of the album.  Note it's `orderNumber` changed from 3072 to 1536, placing it first in the album.  
 
 <img width="517" alt="Screen Shot 2020-07-06 at 12 35 30 AM" src="https://user-images.githubusercontent.com/41546558/86568007-11b32300-bf21-11ea-98a0-30adc45006e7.png">
 
