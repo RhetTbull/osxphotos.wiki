@@ -4,4 +4,4 @@ Welcome to the osxphotos wiki!  The purpose of this wiki is to provide additiona
 * [Motivation for this project](https://github.com/RhetTbull/osxphotos/wiki/Motivation-for-this-project)
 * [Structure of the code](https://github.com/RhetTbull/osxphotos/wiki/Structure-of-the-code)
 * [Understanding the Photos database](https://github.com/RhetTbull/osxphotos/wiki/Understanding-the-Photos-database)
-* [Setting up a new development environment]
+* [Setting up a new development environment]()
