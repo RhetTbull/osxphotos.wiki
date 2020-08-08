@@ -52,6 +52,6 @@ Additional details about the Photos 5 database structure are [here](https://gith
 
 Additional details about the Photos 4 database structure are [here](https://github.com/RhetTbull/osxphotos/wiki/Photos-version-4-database).
 
-Additional details about changes from Photos 5 to Photos database structure are [here](https://github.com/RhetTbull/osxphotos/wiki/Photos-version-5-database)
+Additional details about changes from Photos 5 to Photos database structure are [here](https://github.com/RhetTbull/osxphotos/wiki/Schema-Changes-from-Photos-5-to-Photos-6)
 
 [home](https://github.com/RhetTbull/osxphotos/wiki)
