@@ -5,7 +5,9 @@ Primary Key Changes from Photos 5 to Photos 6
  Z_ENT|Z_NAME
 ---|---
  1|AdditionalAssetAttributes
+```diff
 -2|Adjustment
+```
 -3|AlbumList
 +2|AlbumList
 +3|Asset
