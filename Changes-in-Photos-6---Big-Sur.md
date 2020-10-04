@@ -8,3 +8,8 @@
 - Tables/columns for album join to find album details are now:
   - `"ALBUM_JOIN": "Z_26ASSETS.Z_3ASSETS"`
   - `"ALBUM_SORT_ORDER": "Z_26ASSETS.Z_FOK_3ASSETS"`
+
+- Version in `photos.db:LiGlobals.libraryVersion` remains at `6000` (same version as Photos 5) so instead look at `Photos.sqlite` to find model version:
+  - `SELECT MAX(Z_VERSION), Z_PLIST FROM Z_METADATA` then look for `PLModelVersion` in the `plist` data.
+  - `_PHOTOS_5_MODEL_VERSION = [13000, 13999]`
+    `_PHOTOS_6_MODEL_VERSION = [14000, 14999]`
