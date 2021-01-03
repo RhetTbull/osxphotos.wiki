@@ -27,8 +27,7 @@ The package code is organized in osxphotos per the table below. Most of the file
 |`fileutil.py`|            FileUtil class used by CLI and export for enabling --dry-run option|
 |`imageconverter.py`|      ImageConverter class that converts an image to JPEG using CoreImage|
 |`pathutils.py`|           Utility functions for validating/sanitizing path components|
-|`photokit.py`|            Interface to Apple's PhotoKit framework for direct access to photos stored
-    in the user's Photos library.|
+|`photokit.py`|            Interface to Apple's PhotoKit framework for direct access to photos stored in the user's Photos library.|
 |`photoinfo/`|             PhotoInfo class|
 |`photosdb/`|              PhotosDB class|
 |`phototemplate.py`|       PhotoTemplate class|
