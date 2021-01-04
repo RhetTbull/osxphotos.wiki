@@ -16,3 +16,4 @@
     - `_PHOTOS_5_MODEL_VERSION = [13000, 13999]`
     - `_PHOTOS_6_MODEL_VERSION = [14000, 14999]`
 
+See also [changes](https://github.com/RhetTbull/osxphotos/wiki/Database-changes-from-16.0-to-16.0.1) from 16.0 to 16.0.1.
