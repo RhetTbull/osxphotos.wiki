@@ -1,4 +1,5 @@
-Photos.sqlite:
+Photos.sqlite (from Developer preview beta of Monterey):
+
 
 ```sql
 /* Z_RT_Asset_boundedByRect(Z_PK,ZLATITUDE_MIN,ZLATITUDE_MAX,ZLONGITUDE_MIN,ZLONGITUDE_MAX) */
