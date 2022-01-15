@@ -5,4 +5,4 @@ Welcome to the osxphotos wiki!  The purpose of this wiki is to provide additiona
 * [Structure of the code](https://github.com/RhetTbull/osxphotos/wiki/Structure-of-the-code)
 * [Understanding the Photos database](https://github.com/RhetTbull/osxphotos/wiki/Understanding-the-Photos-database)
 * [Setting up a new development environment](https://github.com/RhetTbull/osxphotos/wiki/Setting-up-a-new-development-environment)
-* [[Developer tools built into oxphotos|Developer tools built into osxphotos]]
+* [[Developer tools built into oxphotos|Developer Tools]]
