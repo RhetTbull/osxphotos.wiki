@@ -2,7 +2,7 @@
 
 ## Import
 
-On Catalina/10.15.7, importing a photo by dragging it into Photos will set Title, Description, and Keywords from XMP fields.  Photos does not appear to read IPTC fields. 
+On Catalina/10.15.7, importing a photo by dragging it into Photos will set Title, Description, and Keywords from XMP fields.  Photos does not appear to read IPTC fields. These same fields are set when importing a photo via AppleScript.
 
 - XMP:Title --> Title
 - XMP:Description --> Description
