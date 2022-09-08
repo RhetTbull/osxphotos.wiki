@@ -84,4 +84,4 @@ IMG_0042.HEIC|1|2022-09-06 03:05:43|2022-09-06 18:58:00
 ```
 
 The results will be sorted most recent share at the top to last share on the bottom.
-Note that this includes shares besides just those shared by AirDrop. For example, shared folders, iMessage, etc. I don't know of a way to distinguish amongst these share types without looking at the individual log details.
+Note that this includes shares besides just those shared by AirDrop. For example, shared albums, iMessage, etc. I don't know of a way to distinguish amongst these share types without looking at the individual log details.
